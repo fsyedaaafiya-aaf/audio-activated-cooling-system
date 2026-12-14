@@ -1,0 +1,8 @@
+*.raw
+*.log
+*.net
+*.op.raw
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
